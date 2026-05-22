@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+<img width="500" height="280" alt="b45e460e563cdcae1097b54a7ab0b5ca" src="https://github.com/user-attachments/assets/1a0baa31-1db1-48e9-b1ca-ee4603b5e70b" />
 <!--
 **oootw/oootw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
